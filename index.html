@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ezer Cheruiyot | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+   <!-- Particles Background -->
+  <div id="particles-js"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header>
+    <nav class="navbar">
+      <div class="nav-container">
+        <a href="#home" class="logo">Ezer Cheruiyot<span>.</span></a>
+
+        <!-- hamburger (mobile) -->
+        <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="hamburger"></span>
+        </button>
+
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#labs" class="nav-link">Labs &amp; CTFs</a></li>
+          <li><a href="#certifications" class="nav-link">Certifications</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+
+          <!-- Theme toggle placed as a list item so it shows nicely on mobile too -->
+          <li class="theme-item">
+            <button id="toggle-theme" aria-label="Toggle theme">
+              <span class="icon show">☀️</span>
+              <span class="label">Light Mode</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero">
+    <div class="hero-text">
+      <h2>Hi, I'm <span>Ezer Cheruiyot</span></h2>
+      <p>Aspiring Cybersecurity Analyst & Ethical Hacker</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+      I’m Ezer Cheruiyot, a cybersecurity enthusiast from Kenya with a strong interest in ethical hacking, risk management, and compliance. My journey began with completing a Cisco Ethical Hacking course, and since then I’ve been actively sharpening my skills through platforms like TryHackMe and real-world projects.
+
+I recently worked as a researcher and tester on a project at Kabarak University, where I applied both technical and analytical skills to strengthen security systems. I’m also advancing my expertise by pursuing the CompTIA Security+ certification at Moringa School.
+
+My focus is on penetration testing, SIEM monitoring, and GRC frameworks (NIST, GDPR), with a growing passion for defending organizations against emerging cyber threats. Beyond technical skills, I value clear communication, collaboration, and problem-solving, knowing that security is as much about people as it is about technology.
+    </p>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <h3>Kabarak Research Project</h3>
+        <p>
+            Researched and tested a <strong>Simple Single Sign-On (SSO)</strong> 
+          system for integration in academic platforms. The project involved 
+          authentication flow testing and security evaluation.
+        </p>
+        <a href="https://github.com/Ezercheruiyot/ProjectSSO" target="_blank" class="btn"">View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+    <!-- Labs & CTFs -->
+  <section id="labs" class="section">
+    <h2>Labs & CTFs</h2>
+    <div class="projects-grid">
+
+      <!-- Sword Apprentice -->
+      <div class="project-card">
+        <h3>Sword Apprentice Badge</h3>
+        <img src="https://tryhackme.com/img/badges/swordapprentice.svg" alt="Sword Apprentice Badge">
+        <p>Earned by completing beginner-level exploitation challenges on SQL databases on TryHackMe.</p>
+        <button class="btn" onclick="toggleDetails('sword-details')">Read More</button>
+        <div id="sword-details" class="details">
+          <ul>
+            <li>Room: SQLMap Room</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Calculated Risk -->
+      <div class="project-card">
+        <h3>Calculated Risk Badge</h3>
+        <img src="https://tryhackme.com/img/badges/threatsandrisks.svg" alt="Calculated Risk Badge">
+        <p>Focused on security risk analysis, attack simulations, and exploit prevention.</p>
+        <button class="btn" onclick="toggleDetails('risk-details')">Read More</button>
+        <div id="risk-details" class="details">
+          <ul>
+            <li>Room: Risk Management Room</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Network Nerd -->
+      <div class="project-card">
+        <h3>Network Nerd Badge</h3>
+        <img src="https://tryhackme.com/img/badges/networkfundamentals.svg" alt="Network Nerd Badge">
+        <p>Recognition for mastering network fundamentals.</p>
+        <button class="btn" onclick="toggleDetails('network-details')">Read More</button>
+        <div id="network-details" class="details">
+          <ul>
+            <li>Room: Network Fundamentals Module</li>
+          </ul>
+        </div>
+      </div>
+
+    <br>
+    <!-- TryHackMe Profile Card -->
+     <div class="tryhackme-card">
+      <h3>TryHackMe Profile</h3>
+      <p>Click below to view my live profile badge</p>
+      <button id="thm-btn" class="btn" onclick="toggleTHM()">View Profile</button>
+
+      <div id="thm-profile" class="thm-profile">
+        <img 
+        src="https://tryhackme-badges.s3.amazonaws.com/Ezerch.png" 
+        alt="Ezer Cheruiyot TryHackMe Profile" 
+        />
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>Penetration Testing</li>
+      <li>System hardening</li>
+      <li>Web Application security</li>
+      <li>Python scripting</li>
+      <li>Incident analysis</li>
+    </ul>
+  </section>
+
+    <!-- Certifications -->
+  <section id="certifications" class="section">
+    <h2>Certifications</h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <h3>Cisco Ethical Hacking</h3>
+        <p>
+            I earned this certification in <strong>2025</strong>, marking a key milestone in my cybersecurity journey. The program focused on both the <em>mindset of an attacker</em> and the <em>responsibility of a defender</em> — teaching me how to think like a hacker in order to build stronger defenses.</p>
+            <p>
+                Through practical labs, I explored how vulnerabilities are discovered and exploited in 
+                networks and applications, and more importantly, how to mitigate them. From simulating 
+                real-world attacks (like SQL injections and privilege escalation) to monitoring security 
+                events through SIEM tools, the training strengthened my ability to not just identify risks but also recommend solutions.
+            </p>
+            <p>
+                This certification represents my ability to <strong>bridge technical knowledge with 
+                problem-solving</strong>, helping organizations anticipate threats before they become incidents.
+            </p>
+        <a href="https://drive.google.com/file/d/1_qb8h3K3PdhwvcxJ9SPoW080FX-lRYMC/view?usp=drive_link" target="_blank" class="btn">View Certificate</a>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <p>Have a question or want to work together? Send me a message:</p>
+  
+  <form id="contact-form" action="https://formspree.io/f/xblzkebp" method="POST">
+    <div class="form-group">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+    </div>
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input 
+      type="email" 
+      id="email" 
+      name="_replyto" 
+      placeholder="Enter your email address" 
+      required
+      pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+      title="Please enter a valid email address (e.g., name@example.com)"
+      >
+    </div>
+
+
+    <div class="form-group">
+      <label for="message">Message</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+    </div>
+
+     <button type="submit" class="btn" id="submit-btn">
+      <span class="btn-text">Send Message</span>
+      <span class="spinner"></span>
+    </button>
+  </form>
+
+  <p id="form-status"></p>
+</section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 Ezer Cheruiyot | Built with </p>
+  </footer>
+
+   <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
